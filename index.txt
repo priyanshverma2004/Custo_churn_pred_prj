@@ -1,0 +1,4 @@
+for run the program 
+
+python train_churn_model.py
+python -m streamlit run app.py 
